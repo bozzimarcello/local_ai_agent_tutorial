@@ -2,8 +2,8 @@ from langchain_ollama.llms import OllamaLLM
 from langchain_core.prompts import ChatPromptTemplate
 from vector import retriever
 
-#model = OllamaLLM(model="llama3.2")
-model = OllamaLLM(model="mistral")
+model = OllamaLLM(model="llama3.2")
+#model = OllamaLLM(model="mistral")
 
 template = """
 You are an expert in answering questions about a pizza restaurant
